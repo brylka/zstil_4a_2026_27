@@ -26,6 +26,7 @@ Repozytorium z materiałami na zajęcia. Tu trafiają instrukcje, wzory i zadani
 |---|---|---|
 | M01 | [Android – start](M01_Android_start_Java.md) | Android Studio, Empty Views Activity, struktura projektu, Activity + layout, emulator i telefon, Logcat |
 | M02 | [Android – widgety, zdarzenia, cykl życia](M02_Android_widgety_zdarzenia_cykl_zycia.md) | LinearLayout, EditText i inne widgety, listenery, walidacja, cykl życia Activity, `onSaveInstanceState`, kalkulator BMI |
+| M03 | [Android – Intent, Toolbar, menu](M03_Android_Intent_Toolbar_menu.md) | druga Activity, extras, `registerForActivityResult`, Toolbar i strzałka wstecz, menu, intenty niejawne (WWW, telefon, udostępnij), back stack |
 
 ## Jak używać LLM
  
